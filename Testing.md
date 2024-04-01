@@ -52,6 +52,11 @@ Requests permission to access user location
 | Use-Case ID | Requirement ID | Software module | Test case ID | Status |
 | UC1 | FR1.1  | index.html  | TF1.1 | Pass |
 | UC1 | FR1.3  | map.html  | TF1.3 | Pass |
+| UC1 | FR1.4 | map.html  | TF1.4 | Pass |
+| UC1 | NFR1.1 | map.html  | TNF1.1 | Pass |
+| UC1 | NFR1.5 | map.html  | TNF1.5a | Pass |
+| UC1 | NFR1.5 | table.html  | TNF1.5b | Pass |
+| UC1 | NFR1.6 | ALL  | TNF1.6 | Pass |
 
 
 
