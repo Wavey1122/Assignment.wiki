@@ -50,6 +50,7 @@ Requests permission to access user location
 |  TNF1.8 | UAT | The data should be up to date and less than one year old | 1.Confirm last update on Bristol Open data |
 
 | Use-Case ID | Requirement ID | Software module | Test case ID | Status |
+
 | UC1 | FR1.1  | index.html  | TF1.1 | Pass |
 
 | UC1 | FR1.3  | map.html  | TF1.3 | Pass |
