@@ -22,6 +22,7 @@ Performance Testing:
 Test the system's response time when looking for parks, especially when dealing with a huge dataset.
 Requests permission to access user location 
 | Use-Case ID | Requirement ID | Test Case | Status 
+
 |  TF1.1 | UAT | Requests permission to access user location | 1.User clicks "Find on Map"
                                                                2.Confirmation box appears, requesting permission|
 
