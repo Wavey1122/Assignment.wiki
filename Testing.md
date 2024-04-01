@@ -24,20 +24,27 @@ Requests permission to access user location
 | Use-Case ID | Requirement ID | Test Case | Status 
 |  TF1.1 | UAT | Requests permission to access user location | 1.User clicks "Find on Map"
                                                                2.Confirmation box appears, requesting permission|
+
 |  TF1.3 | UAT | Map centred on user location | 1.User clicks "Find on Map"
                                                  2.User grants permission
                                                  3.Map appears centred on user location |
+
 | TF1.4| UAT | Markers added to the map for each tool station | 1.User clicks "Find on Map"
                                                                 2.User grants permission
                                                                 3.Map shows markers for each tool station in the area |
+
 | TNF1.1 | UAT | Defaults to Bristol City Centre | 1. User clicks "Find on Map" |
                                                    2.User denies permission
                                                    3.Map centred on Bristol City Centre |
+
 |  TNF1.5a | UAT | The app should respond to the user within 5 seconds  | 1. User clicks "Find on Map" 
                                                                           2. Maps appear on 5 seconds |
+
 |  TNF1.5b | UAT | The app should respond to the user within 5 seconds | 1. User clicks "Find by type"
                                                                          2. Table appears by 5 seconds |
+
 |  TNF1.6 | UAT | The app should work on Chrome and Safari browsers  | 1. Perform all test on Chrome/Safari |
+
 |  TNF1.8 | UAT | The data should be up to date and less than one year old | 1.Confirm last update on Bristol Open data |
 
 
