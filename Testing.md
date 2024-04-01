@@ -10,7 +10,7 @@ Map Integration: If there is a map component, ensure that it accurately displays
 Error Handling: Enter erroneous or incomplete information and see if the system provides you with suitable error messages.
 Compatibility Testing:
 
-To ensure compatibility and responsiveness, run the program on various platforms (PCs, tablets, cellphones) and browsers.
+To ensure compatibility and responsiveness, run the program on various platforms (PCs, tablets, cell phones) and browsers.
 
 Scenario Testing:
 
@@ -21,18 +21,18 @@ Performance Testing:
 
 Test the system's response time when looking for parks, especially when dealing with a huge dataset.
 Requests permission to access user location 
-| Use-Case ID | Requirement ID | Test Case | Status |
+| Use-Case ID | Requirement ID | Test Case | Status 
 |  TF1.1 | UAT | Requests permission to access user location | 1.User clicks "Find on Map"
-                                                               2.Confirmation box appears,requesting permission|
-|  TF1.3 | UAT | Map centered on user location | 1.User clicks "Find on Map"
+                                                               2.Confirmation box appears, requesting permission|
+|  TF1.3 | UAT | Map centred on user location | 1.User clicks "Find on Map"
                                                  2.User grants permission
-                                                 3.Map appears centered on user location |
+                                                 3.Map appears centred on user location |
 | TF1.4| UAT | Markers added to the map for each tool station | 1.User clicks "Find on Map"
                                                                 2.User grants permission
                                                                 3.Map shows markers for each tool station in the area |
 | TNF1.1 | UAT | Defaults to Bristol City Centre | 1. User clicks "Find on Map" |
                                                    2.User denies permission
-                                                   3.Map centered on Bristol City Centre |
+                                                   3.Map centred on Bristol City Centre |
 |  TNF1.5a | UAT | The app should respond to the user within 5 seconds  | 1. User clicks "Find on Map" 
                                                                           2. Maps appear on 5 seconds |
 |  TNF1.5b | UAT | The app should respond to the user within 5 seconds | 1. User clicks "Find by type"
