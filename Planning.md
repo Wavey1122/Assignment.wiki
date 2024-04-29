@@ -18,5 +18,4 @@ There are multiple purposes,primarily adressing various problems and concerns pr
 
 ## Project Scope
 TODO: Scope of the System of Interest. Include a bullet list of things from your context diagram that are in scope.
-
-![](‪C:\Users\Daad Hersi\OneDrive\IMG_5511.jpg)
+![]("D:\Daad Hersi\Documents\IMG_5511.png")
