@@ -1,4 +1,4 @@
-![]("D:\Daad Hersi\Documents\IMG_5511.png")# Project Proposal
+# Project Proposal
 
 
 ## Business Case
@@ -18,4 +18,4 @@ There are multiple purposes,primarily addressing various problems and concerns p
 
 ## Project Scope
 TODO: Scope of the System of Interest. Include a bullet list of things from your context diagram that are in scope"
- (Documents\IMG_5511.png)"
+ ![URL use case diagram](Documents\IMG_5511.png)"
