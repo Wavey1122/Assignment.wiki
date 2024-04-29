@@ -17,4 +17,5 @@ I researched and found that the website Bristol future parks with over 2,500 hec
 There are multiple purposes,primarily addressing various problems and concerns primarily addressing various problems and concerns such as lack of spaces,promotion of physical and mental health well-being,environmental awareness and education,community engagement and social cohesion and urban planning and deployment.
 
 ## Project Scope
-TODO: Scope of the System of Interest. Include a bullet list of things from your context diagram that are in scope\Documents\IMG_5511.png"
+TODO: Scope of the System of Interest. Include a bullet list of things from your context diagram that are in scope"
+(Documents\IMG_5511.png)"
