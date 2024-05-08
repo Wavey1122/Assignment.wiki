@@ -5,7 +5,7 @@ TODO: Describe the system implemented (Describe the dataset. Are there any known
 The open data source designed to find parks and green areas typically consists of a database or collection of datasets that include geographic and metadata information.
 
 Dataset Description
-- **content**: The dataset will include information about location coordinates, park names, types of green spaces (national parks, urban parks, nature reserves, playgrounds, gardens, etc.), facilities available (playgrounds, sports areas, picnic spots, etc.), and additional metadata like area size, hours of operation, and accessibility features.
+- **Content**: The dataset will include information about location coordinates, park names, types of green spaces (national parks, urban parks, nature reserves, playgrounds, gardens, etc.), facilities available (playgrounds, sports areas, picnic spots, etc.), and additional metadata like area size, hours of operation, and accessibility features.
 - **Sources**: The data will be sourced from Bristol city council, public contributions. OpenStreetMap (OSM), USGS, and various government websites 
 - **Format**: These datasets are usuaformat like CSV, JSON, GeoJSON, or shapefiles.
 
