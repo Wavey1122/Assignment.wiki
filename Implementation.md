@@ -2,8 +2,6 @@
 
 Introduction
 
-TODO: Describe the system implemented (Describe the dataset. Are there any known issues? Describe any configuration data).
-The open data source designed to find parks and green areas typically consists of a database or collection of datasets that include geographic and metadata information.
 
 Dataset Description
 - **Content**: The dataset will include information about location coordinates, park names, types of green spaces (national parks, urban parks, nature reserves, playgrounds, gardens, etc.), facilities available (playgrounds, sports areas, picnic spots, etc.), and additional metadata like area size, hours of operation, and accessibility features.
@@ -30,9 +28,6 @@ Dataset Description
 
 This setup provides a basic yet flexible framework for managing an open dataset on parks and green areas, although specific implementations may vary.
 
-## Project Structure
-TODO: Provide an outline of the project folder structure and the role of each file within it.
-provide a table listing the number of jslint warnings/reports for each module.
 
 ## Software Architecture
 TODO: Describe the major components of your architecture. Are any particular architectural styles being used?
