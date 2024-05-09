@@ -8,14 +8,10 @@ Search Functionality: Manually search for parks using various parameters such as
 
 Map Integration: If there is a map component, ensure that it accurately displays parks and their locations.
 Error Handling: Enter erroneous or incomplete information and see if the system provides you with suitable error messages.
-Compatibility Testing:
 
-To ensure compatibility and responsiveness, run the program on various platforms (PCs, tablets, cell phones) and browsers.
+Compatibility Testing:To ensure compatibility and responsiveness, run the program on various platforms (PCs, tablets, cell phones) and browsers.
 
-Scenario Testing:
-
-
-Create various scenarios, such as searching for a park with specific facilities (e.g., restrooms, picnic spaces), searching for a park within a given distance of a specified place, and so on, and ensure that the system delivers accurate results.
+Scenario Testing:Create various scenarios, such as searching for a park with specific facilities (e.g., restrooms, picnic spaces), searching for a park within a given distance of a specified place, and ensure that the system delivers accurate results.
 Performance Testing:
 
 
