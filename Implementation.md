@@ -60,14 +60,32 @@ TODO: Describe the major components of your architecture. Are any particular arc
    - **Recommendation Engine**: Suggests parks based on user preferences and historical data.
 
 ### Architectural Style
-- **Microservices**: The architecture might be implemented using microservices, where each component is a self-contained service communicating over REST APIs. This ensures modularity and scalability.
+- **Microservices**: The architecture will be implemented using microservices, where each component is a self-contained service communicating over REST APIs. This ensures modularity and scalability.
 - **Layered Architecture**: It follows a layered pattern with clear separation between data, API, and frontend layers, promoting loose coupling and clear responsibilities.
 - **Event-Driven Architecture**: For the data ingestion layer, an event-driven approach ensures new data triggers ingestion and processing automatically.
 - **GIS-Centric**: Incorporates GIS tools for accurate geospatial data processing and querying.
 
 This structure facilitates easy management, testing, and deployment while enabling future scalability and maintenance.
 ## Bristol Open Data API
+
 TODO: Document each query to Bristol Open Data
 
-![UML Class diagrams representing JSON query results](images/class1.png)
+Query to List All Parks
+URL: GET /api/v1/parks
+Parameters:
+limit: Optional, number of results per page.
+offset: Optional, index from where to start results.
+
+Query to Search Parks by Facilities
+URL: GET /api/v1/parks/search
+Parameters:
+facility: Facility type to filter parks (e.g., "Playgrounds", "Hiking Trails").
+limit: Optional, results per page.
+offset: Optional, index to start results.
+
+Query to Retrieve Park Details by ID
+URL: GET /api/v1/parks/{park_id}
+Path Parameter: {park_id}, the unique identifier for a specific park.
+
+[UML Class diagrams representing JSON query results](images/class1.png)
 TODO: Repeat as necessary
