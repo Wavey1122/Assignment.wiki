@@ -87,5 +87,5 @@ Query to Retrieve Park Details by ID
 URL: GET /api/v1/parks/{park_id}
 Path Parameter: {park_id}, the unique identifier for a specific park.
 
-[UML Class diagrams representing JSON query results](images/class1.png)
+[UML Class diagrams representing JSON query results](![](file:///C:/Users/User/Downloads/DALL%C2%B7E%202024-05-09%2001.10.54%20-%20Create%20a%20simplified%20UML%20class%20diagram%20for%20an%20open%20data%20system%20to%20find%20parks%20and%20green%20areas.%20Include%20only%20the%20Park%20class%20with%20attributes%20like%20id%20(int).webp)images/class1.png)
 TODO: Repeat as necessary
