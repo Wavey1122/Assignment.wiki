@@ -1,6 +1,6 @@
  ### User stories
 TODO: As a pet parent I want to find parks and green spaces in case I would like to take my pet for a walk.
-      As a outdoor event manager I want to find parks and green spaces in case I would an need an area to host outdoor events.
+      As a outdoor event manager I want to find parks and green spaces in case I would need an area to host outdoor events.
 
 ### Actors
 TODO: List and describe the actors/users for this product.
@@ -10,7 +10,7 @@ Actors: Environmentalists, pet parents and outdoor event managers.
 
 | TODO: USE-CASE ID e.g. UC2,| TODO: Outdoor Event Manager | 
 | -------------------------------------- | ------------------- |
-| **Description** | TODO: As a outdoor event manager I want to find my a park for an outdoor event |
+| **Description** | TODO: As a outdoor event manager I want to find a park for an outdoor event |
 | **Actors** | TODO: Outdoor event manager |
 | **Assumptions** | TODO: Browser supports geo-location
 | **Steps** | TODO: 1. Opt to view table of parks and green spaces
@@ -25,7 +25,7 @@ Actors: Environmentalists, pet parents and outdoor event managers.
 
 | TODO:  UC1, | TODO: USE-CASE N | 
 | -------------------------------------- | ------------------- |
-| **Description** | TODO: As a organiser of a outdoor walking group i am looking for a park|
+| **Description** | TODO: As a organiser of a outdoor walking group I am looking for a park|
 | **Actors** | TODO: Browser supports geo-location |
 | **Assumptions** | TODO: Browser supports geo-location
 | **Steps** | TODO: Opt to view table of parks and green spaces
