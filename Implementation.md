@@ -6,7 +6,7 @@ Introduction
 Dataset Description
 - **Content**: The dataset will include information about location coordinates, park names, types of green spaces (national parks, urban parks, nature reserves, playgrounds, gardens, etc.), facilities available (playgrounds, sports areas, picnic spots, etc.), and additional metadata like area size, hours of operation, and accessibility features.
 - **Sources**: The data will be sourced from Bristol city council, public contributions. OpenStreetMap (OSM), USGS, and various government websites 
-- **Format**: These datasets are usuaformat like CSV, JSON, GeoJSON, or shapefiles.
+- **Format**: The datasets is in format like CSV, JSON, GeoJSON, or shapefiles.
 
 ### System Implementation
 - **Geographic Information System (GIS)**: A GIS application will be implemented to store, manage, and visualize the geographic data.
@@ -82,5 +82,5 @@ Query to Retrieve Park Details by ID
 URL: GET /api/v1/parks/{park_id}
 Path Parameter: {park_id}, the unique identifier for a specific park.
 
-[UML Class diagrams representing JSON query results](![](file:///C:/Users/User/Downloads/DALL%C2%B7E%202024-05-09%2001.10.54%20-%20Create%20a%20simplified%20UML%20class%20diagram%20for%20an%20open%20data%20system%20to%20find%20parks%20and%20green%20areas.%20Include%20only%20the%20Park%20class%20with%20attributes%20like%20id%20(int).webp)images/class1.png)
+[UML Class diagrams representing JSON query results](![](file:///C:/Users/User/Downloads/DALL%C2%B7E%202024-05-09%2001.08.31%20-%20Create%20a%20component%20diagram%20for%20an%20open%20data%20system%20to%20find%20parks%20and%20green%20areas.%20Include%20components%20such%20as%20Database,%20API%20Server,%20GIS%20Processing,%20Web.webp))
 TODO: Repeat as necessary
